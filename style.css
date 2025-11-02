@@ -1,0 +1,623 @@
+@font-face {
+    font-family: d;
+    src: url(./SourceSerif4_48pt-Regular.ttf);
+}
+
+@font-face {
+    font-family: m;
+    src: url(./MonumentExtended-Regular.otf);
+}
+
+@font-face {
+    font-family: p;
+    src: url(./Playfair_9pt-Regular.ttf);
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    
+
+}
+
+#page1{
+    height: 130%;
+    width: 100%;
+    /* background-color: rgb(224, 233, 102); */
+    
+}
+
+#nav{
+    height: 70px;
+    width: 100%;
+    /* background-color: royalblue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+
+#nav-part1{
+    width: 30%;
+    /* background-color: yellow; */
+    display: flex;    
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+#nav-part1 h4{
+    font-size: 15px;
+    font-weight: 500;
+    
+}
+
+#nav img{
+    height: 60px;
+
+}
+
+#nav-part2{
+    width: 30%;
+    /* background-color: yellow; */
+    display: flex;    
+    align-items: center;
+    justify-content: flex-end;
+}
+
+
+
+#nav-part2 button{
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    background-color: black;
+    color: white;
+
+    margin: 0 10px;
+}
+
+#nav-part2 button:nth-child(1){
+    background-color: transparent;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+#content{
+    /* height: 400px; */
+    height: calc(100% - 70px);
+    width: 100%;
+    /* background-color: rgb(213, 150, 163); */
+    padding-top: 50px
+
+}
+
+#content h3{
+    background-color: #F2B0EA;
+    padding: 8px 12px;
+    width: fit-content;
+    border-radius: 50px;
+    /* text-align: center;x */
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    /* sirf   x    axis mei center lana hai toh    translateX */
+    font-size: 15px;
+    font-weight: 100;
+
+
+}
+
+#content h1{
+    /* font-size: 60px; */
+    font-size: 5vw;
+    text-align: center;
+    margin: 10px 20px;
+    /* background-color: red; */
+    font-family:  p;
+    font-weight: 100;
+    line-height: 5vw;
+}
+
+#content h4{
+    font-size: 19px;
+    text-align: center;
+    font-weight: 500;
+}
+
+#content button{
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    background-color: black;
+    color: white;
+
+    margin: 20px 0px;
+
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#bottom{
+    
+    height: 300px;
+    width: 100%;
+    /* background-color: red; */
+    padding: 5px;
+    
+    /* display: flex;
+    flex-wrap: nowrap;
+    gap: 30px;
+    overflow-x: auto;
+    overflow-y: hidden; */
+
+    /*! ----------------- for inline block--------------------- */
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+}
+
+#bottom::-webkit-scrollbar{
+    display: none;
+}
+
+
+/* ! display flex nahi use karenge ,kyu ki  more elements add krne pr size srink kr dega  but flex-wrap , flex-srink de ke adjust kr sakte hain */
+
+
+.elem{
+    /* flex-shrink: 0; */
+    
+    /*! ----------------- for inline block--------------------- */
+    display: inline-block;
+
+    height: 100%;
+    width: 250px;
+    background-color: royalblue;
+    /* border: 2px solid black; */
+    margin-right: 30px;
+    border-radius: 40px;
+    overflow: hidden;
+
+    position: relative;
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.elem video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.elem .text-bottom{
+    height: 40%;
+    width: 100%;
+    background-color: rgba(26, 26, 26, 0.507);
+    bottom: 0;
+    position: absolute;
+    color: white;
+    padding: 5px 20px;
+    line-height: 20px;
+    
+
+}
+.elem .text-bottom h5{
+    width: fit-content;
+    border-radius: 50px;
+    border: 1px solid wheat;
+    padding: 5px 10px;
+    display: flex;
+}
+.elem .text-bottom .capsules{
+    display: flex;
+    margin-top: 15px;
+    gap: 5px;
+}
+
+
+
+
+
+
+
+
+#page2{
+    height: 430%;
+    width: 100%;
+    /* background-color: rgb(185, 80, 80); */
+    position: relative;
+    padding: 25px;
+    padding-top: 100px;
+}
+
+#page2 h1{
+    text-align: center;
+    font-weight: 500;
+    font-size: 50px;
+    /* background-color: rebeccapurple; */
+    margin-bottom: 50px;
+}
+
+.box{
+    height: 270px;
+    width: 370px;
+    /* background-color: red; */
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    display: inline-block;
+    margin: 10px;
+    position: relative;
+   
+    
+}
+
+.box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+ 
+}
+
+.box video{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+ 
+}
+
+.box-bottom{
+    height: 40%;
+    width: 100%;
+    /* background-color: black; */
+    /* background: linear-gradient(to right bottom, red,blue); */
+    /* background: linear-gradient(orange,white,green); */
+    background: linear-gradient(transparent ,rgba(0, 0, 0, 0.751));
+
+    position: absolute;
+    /* bottom: 0; */
+    bottom: -40%;
+    /* !        same as the HEIGHT */
+
+    transition: all ease 0.3s;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+
+}
+
+.box-bottom i{
+    background-color: white;
+    padding: 8px 9px;
+    color: black ;
+    font-size: 15px;
+    border-radius: 50%;
+
+
+}
+
+.box-bottom h5{
+    font-size: 20px;
+    font-weight: 200;
+
+}
+
+
+
+
+.box:hover .box-bottom{
+    /* scale: 1.5; */
+    bottom: 0;
+}
+
+.box:hover{
+    /* box-shadow: 5px 3px 0px black; */
+    box-shadow: 0px 2px 20px rgba(0, 0, 0, 0.829);
+
+
+}
+
+.box:hover img{
+    /* scale: 0.9 */
+    scale: 1.1;
+}
+
+.box:hover video{
+    /* scale: 0.9 */
+    scale: 1.1;
+}
+
+
+#page2 h4{
+    width: fit-content;
+    /* text-align: center; */
+    margin-top: 60px;
+    font-size: 20px;
+    border: 2px solid black;
+    border-radius: 50px;
+    padding: 10px 25px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+ 
+}
+
+
+
+
+
+#page3{
+    height: 100%;
+    width: 100%;
+    background-color: #FFDA79;
+    position: relative;
+
+
+}
+
+#page3 h1{
+    font-size: 75px;
+    font-weight: 500;
+    /* background-color: aqua; */
+    width: fit-content;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-top: 90px;
+    line-height: 75px;
+
+}
+
+#page3>p{
+    /* width: fit-content; */
+    text-align: center;
+    margin-top: 20px;
+    /* background-color: red; */
+    font-size: 25px;
+    font-weight: 100;
+    /* position: relative; */
+    
+    
+
+}
+
+#page3 p:nth-last-child(2){
+    /* background-color: rgba(0, 204, 255, 0.393); */
+    font-size: 23px;
+    /* border: 2px solid black; */
+    /* border-bottom: 2px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+   
+}
+
+#page3 p:nth-last-child(1){
+    /* background-color: rgba(255, 0, 200, 0.393); */
+    font-size: 23px;
+    border-bottom: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+   
+}
+
+#buttons{
+    width: fit-content;
+    /* background-color: rgb(38, 255, 0); */
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    
+
+}
+
+#page3 button{
+    align-items: center;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 20px;
+    border: 2p solid black;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    position: relative;
+
+    border: none;
+    margin: 40px 0px;
+    margin-right: 20px;
+    margin-left: 20px;
+ 
+}
+
+#page3 button:nth-last-child(1){
+    background-color: white;
+    color: black;
+}
+
+
+#para{
+    /* background-color: rgb(9, 255, 0); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+
+
+#page4{
+    margin-top: 130px;
+    height: 80%;
+    width: 100%;
+    /* background-color: rosybrown; */
+
+}
+
+#scroll{
+    height: 40vh;
+    width: 100%;
+    /* background-color: red; */
+    /* position: relative; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+
+}
+
+#scroll img{
+    height: 35vh;
+    width: 15%;
+    border-radius: 10px;
+    margin: 0.7vw;
+
+   
+
+}
+
+#container{
+    height: 100%;
+    width: 100%;
+    display: inline-block;
+    padding: .5vw .5vw;
+    animation: anime;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 7s;
+
+}
+
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+
+
+
+#footer{
+    height: 20vh;
+    width: 100%;
+    /* background-color: yellow; */
+    display: flex;
+}
+
+#part1{
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background-color: red; */
+    font-size: 18px;
+    font-weight: 100;
+    padding: 0px 30px;
+}
+#footer  #part1 img{
+    height: 60px;
+}
+
+
+
+#part2{
+    
+    height: 30%;
+    /* background-color: blue; */
+    display: flex;
+    align-self: center;
+    justify-items: space-between;
+    font-size: 22px;
+    gap: 15px;
+    margin-left: 10px;
+    padding: 7px 0;
+    
+
+}
+
+
+#footer-part3{
+    height: 20vh;
+    width: 100%;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#footer-part3-left{
+    /* background-color: aqua; */
+    width: 30%;
+    display: flex;
+    padding: 1.5vw 2.7vw;
+    gap: 1.5vw;
+
+
+}
+
+#footer-part3-left h5{
+    font-size: 15px;
+    font-weight: 100;
+    align-self: center;
+
+}
+
+#footer-part3-right{
+    width: 35%;
+    display: flex;
+    /* background-color: orchid; */
+    gap: 1.5vw;
+    padding: 1.5vw 2.7vw;
+    
+
+}
+
+#footer-part3-right h5{
+    font-size: 15px;
+    font-weight: 100;
+    
+
+    
+}
